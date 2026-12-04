@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "gori": {
+      "type": "stdio",
+      "command": "gori",
+      "args": [
+        "mcp",
+        "--tools",
+        "@recon,create_repeater"
+      ],
+      "env": {}
+    },
+    "burp": {
+      "type": "sse",
+      "url": "http://127.0.0.1:9876/"
+    }
+  }
+}
