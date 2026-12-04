@@ -1,0 +1,3 @@
+# Docs site (MkDocs Material) — used by .github/workflows/docs.yml and local builds.
+mkdocs-material>=9.5
+pymdown-extensions>=10.7

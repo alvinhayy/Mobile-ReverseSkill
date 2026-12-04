@@ -86,7 +86,7 @@ Tools: swift-demangle, Hopper (auto).
 4. **URL scheme** (`cydia://`) → hook `UIApplication -canOpenURL:`.
 5. **sysctl** (`KERN_PROC` → `kinfo_proc`) → clear `P_TRACED` in `p_flag`.
 
-Unified script: [`../runtime/ios-bypass.js`](../runtime/ios-bypass.js).
+Unified script: [`../runtime/ios-bypass.js`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/ios-bypass.js).
 
 ## Key protection-bypass checklist
 | Protection | iOS bypass |

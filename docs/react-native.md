@@ -10,7 +10,7 @@ JSC = `index.android.bundle` text).
 - Grep the decompiled bundle for endpoints, `Bearer`, admin/internal paths, hardcoded secrets.
 - Hermes deep tools: `hermes_rs`, `hasmer`, "Bytecode Studio".
 
-## Dynamic — Frida ([`../runtime/rn-frida-hook.js`](../runtime/rn-frida-hook.js))
+## Dynamic — Frida ([`../runtime/rn-frida-hook.js`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/rn-frida-hook.js))
 ```bash
 frida -U -f <pkg> -l runtime/rn-frida-hook.js -l runtime/ssl-pinning-universal.js
 ```

@@ -16,15 +16,15 @@ AOT snapshot (`libapp.so`):
 Correlate both outputs rather than treating either as recovered source. `reFlutter` is the
 repackage companion. The pipeline needs the **arm64** `libapp.so` (pass the arm64 split / XAPK).
 Detailed r2flutter usage and confidence rules live in
-[`../skills/reverse-engineer/references/r2flutter.md`](../skills/reverse-engineer/references/r2flutter.md).
+[`../skills/reverse-engineer/references/r2flutter.md`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/skills/reverse-engineer/references/r2flutter.md).
 
 ## TLS interception (three tiers)
 Flutter uses its own BoringSSL and **ignores the system proxy**, so browser-style proxying fails.
 
-1. **Standard unpin** — [`../runtime/flutter-tls.js`](../runtime/flutter-tls.js) patches
+1. **Standard unpin** — [`../runtime/flutter-tls.js`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/flutter-tls.js) patches
    `ssl_verify_peer_cert` (NVISO-style pattern scan). Works for many builds.
 2. **Proxy redirect (when unpin isn't enough)** —
-   [`../runtime/flutter-tls-connect-redirect.js`](../runtime/flutter-tls-connect-redirect.js) hooks
+   [`../runtime/flutter-tls-connect-redirect.js`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/flutter-tls-connect-redirect.js) hooks
    `connect()`/`send()` to redirect outbound TCP to your proxy and inject an HTTP `CONNECT` so
    mitmproxy (run in **regular mode**) learns the real host. Set `PROXY_HOST`/`PROXY_PORT`.
 3. **Binary-patch fallback (when Frida pattern scans fail)** — load `libflutter.so` in Ghidra,
@@ -39,7 +39,7 @@ arm64 emulator image) for the Frida tiers.
 ## Root / jailbreak detection
 The `flutter_jailbreak_detection` plugin delegates to **RootBeer** (Android) /
 **IOSSecuritySuite** (iOS) over a MethodChannel returning `jailbroken`/`developerMode`. Bypass:
-- [`../runtime/flutter-jb-root-bypass.js`](../runtime/flutter-jb-root-bypass.js) — neutralise
+- [`../runtime/flutter-jb-root-bypass.js`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/flutter-jb-root-bypass.js) — neutralise
   RootBeer + force the plugin's `onMethodCall` results to false. (Also load `android-root-bypass.js`.)
 - Static: a ~12-line smali patch of the plugin's boolean return, then `scripts/patch-apk.sh build`.
 

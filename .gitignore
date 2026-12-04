@@ -26,3 +26,7 @@ detect.txt
 
 # RE targets (never commit APKs/secrets)
 targets/
+
+# MkDocs build output (deployed by CI, never commit)
+site/
+.cache/

@@ -1,6 +1,6 @@
 # Frida + Objection — deep usage
 
-For **authorized** dynamic analysis only. Ready-made bypass scripts: [`../runtime/`](../runtime/).
+For **authorized** dynamic analysis only. Ready-made bypass scripts: [`../runtime/`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/).
 
 ## Frida core API
 

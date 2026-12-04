@@ -1,7 +1,7 @@
 # Root / Jailbreak / Anti-debug / SSL-Pinning bypass reference
 
 Defensive-research reference for **authorized** mobile assessments. Ready-to-use Frida scripts
-derived from this doc live in [`../runtime/`](../runtime/) (see that folder's README).
+derived from this doc live in [`../runtime/`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/) (see that folder's README).
 
 ## Detection layer model
 
@@ -33,12 +33,12 @@ Layer 3: Environment detection (on-demand)
 | Google Play Integrity | replaces SafetyNet | Trickystore + PIF |
 | custom native check | syscall reads /proc/self/status | hook the syscall or remount /proc |
 
-Combined Frida bypass → [`../runtime/android-root-bypass.js`](../runtime/android-root-bypass.js)
+Combined Frida bypass → [`../runtime/android-root-bypass.js`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/android-root-bypass.js)
 (RootBeer methods, `Build.TAGS`→`release-keys`, hide magisk/frida/xposed packages).
 
 ## iOS jailbreak-detection bypass
 
-Multi-layer hooks (see [`../runtime/ios-bypass.js`](../runtime/ios-bypass.js)):
+Multi-layer hooks (see [`../runtime/ios-bypass.js`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/ios-bypass.js)):
 1. **Filesystem** — hook `NSFileManager -fileExistsAtPath:` → NO for `/Applications/Cydia.app`,
    `/var/lib/apt`, `/bin/bash`, `/usr/sbin/sshd`, `/etc/apt`, `/Library/MobileSubstrate`.
 2. **fork** (blocked in the sandbox) — `Interceptor.replace(fork)` → return -1.
@@ -53,7 +53,7 @@ Multi-layer hooks (see [`../runtime/ios-bypass.js`](../runtime/ios-bypass.js)):
 - **ptrace(PTRACE_TRACEME)** self-trace → hook `ptrace` → return 0.
 - **TracerPid** in `/proc/self/status` → hook `fopen`, fake the `status` content (TracerPid: 0).
 - **`Debug.isDebuggerConnected`** (Java) → return false.
-See [`../runtime/android-antidebug.js`](../runtime/android-antidebug.js).
+See [`../runtime/android-antidebug.js`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/android-antidebug.js).
 
 ### iOS
 - **PT_DENY_ATTACH** (`ptrace(31,…)`) → `Interceptor.replace(ptrace)`, ignore request 31.
@@ -62,7 +62,7 @@ See [`../runtime/android-antidebug.js`](../runtime/android-antidebug.js).
 
 ## SSL-Pinning bypass
 
-### Android — five layers ([`../runtime/ssl-pinning-universal.js`](../runtime/ssl-pinning-universal.js))
+### Android — five layers ([`../runtime/ssl-pinning-universal.js`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/ssl-pinning-universal.js))
 ```
 Layer 1 — TrustManager: accept all certificates
 Layer 2 — OkHttp CertificatePinner: hook → empty the pin list

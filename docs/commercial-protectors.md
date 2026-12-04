@@ -5,7 +5,7 @@ to Java via `RegisterNatives`, so the fastest way in is to enumerate those bindi
 analyze/patch the specific routines.
 
 ## Generic methodology
-1. **Enumerate native bindings** — [`../runtime/registernatives-dump.js`](../runtime/registernatives-dump.js)
+1. **Enumerate native bindings** — [`../runtime/registernatives-dump.js`](https://github.com/alvinhayy/Mobile-ReverseSkill/blob/main/runtime/registernatives-dump.js)
    logs every `RegisterNatives` (name, signature, native address+offset). For Appdome the logic
    compiles into **`libloader.so`**; each detection routine's offset shows up here.
 2. **Analyze in Ghidra** — open the lib, jump to the offsets, read the checks (root/frida/emulator/
