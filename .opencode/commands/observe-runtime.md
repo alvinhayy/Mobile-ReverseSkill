@@ -56,7 +56,9 @@ fixed coordinates.
 ### 6. Observe & correlate
 While driving, watch three streams and tie them to the static hypotheses:
 - **frida log** (`$LOG`) — hooked requests, bypass hits, blocked/allowed.
-- **network** — Burp (if `/setup burp` done) or `adb logcat` for URLs/tokens.
+- **network** — the intercept MCP if `/setup` wired a proxy: Burp (`mcp__burp__*`,
+  `get_proxy_http_history`) or Gori (`mcp__gori__*`, `intercept_get`/`list_history`/`get_flow`);
+  else `adb logcat` for URLs/tokens.
 - **UI state** — screenshots / hierarchy.
 Confirm or refute each finding from `FINDINGS.md` (e.g. does `/upload_profile_picture_url` fetch
 an attacker URL → SSRF; is a hidden/admin path reachable; IDOR on numeric ids; tokens in logs).

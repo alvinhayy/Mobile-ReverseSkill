@@ -164,7 +164,7 @@ matrix above. To use them outside this repo, install user-globally with
 | `/patch-apk <apk>` | Static patch/rebuild/re-sign (decompile→smali→apktool b→apksigner), or `depin` via apk-mitm |
 | `/root-avd [api]` | Rooted AVD (KernelSU on Apple Silicon, Magisk on x86_64) |
 | `/spawn [avd-name]` | Boot a rooted KernelSU AVD — auto-picks the only one, else `/spawn <name>` |
-| `/setup [burp\|httptoolkit\|all]` | Prep dynamic analysis — proxy CA in the trust store + `frida-server` + `uiautomator2-mcp` |
+| `/setup [burp\|gori\|httptoolkit\|all]` | Prep dynamic analysis — intercepting-proxy CA (Burp/Gori) in the trust store + `frida-server` + `uiautomator2-mcp` |
 
 ### Interactive / long-running steps open in a new tab
 
@@ -227,7 +227,7 @@ docs/
   research/mobile-pentesting/   full-text verbatim archive of the 65-post source series
                        (included with the author's permission for open-source use)
   TOOLING.md           per-stack toolchain matrix (+ iOS lab tooling)
-  MCP-SETUP.md         device-automation MCP (uiautomator2) + Burp CA routes
+  MCP-SETUP.md         device-automation MCP (uiautomator2) + Burp/Gori intercept backends + CA routes
   bypass-reference.md · frida-objection.md   root/JB/anti-debug/SSL + Frida/Objection/RMS
   react-native.md · flutter.md               RN & Flutter static + dynamic + TLS
   ios-reversing.md · ios-nojailbreak.md       iOS RE + non-jailbreak pipeline
