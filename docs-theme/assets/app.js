@@ -1,6 +1,6 @@
 /* Mobile-ReverseSkill docs — client behaviour (no framework). */
 (function () {
-  var ROOT = window.__ROOT__ || "";
+  var ROOT = window.MRE_ROOT || "";
 
   /* ---- theme ---- */
   var root = document.documentElement;
@@ -63,9 +63,10 @@
   /* ---- search ---- */
   var input = document.getElementById("q"), panel = document.getElementById("results");
   var idx = null, sel = -1, items = [];
+  var SEARCH_URL = window.MRE_SEARCH || (ROOT + "search.json");
   function load(cb) {
     if (idx) return cb();
-    fetch(ROOT + "search.json").then(function (r) { return r.json(); })
+    fetch(SEARCH_URL).then(function (r) { return r.json(); })
       .then(function (d) { idx = d; cb(); }).catch(function () { idx = []; cb(); });
   }
   function esc(s){return s.replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c];});}

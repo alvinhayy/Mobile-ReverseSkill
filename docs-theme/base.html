@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="__LANG__" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="__ROOT__assets/style.css">
 <link rel="stylesheet" href="__ROOT__assets/code.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%233b5bdb'/><text x='16' y='23' font-family='monospace' font-size='20' font-weight='700' fill='white' text-anchor='middle'>M</text></svg>">
-<script>window.__ROOT__="__ROOT__";</script>
+<script>window.MRE_ROOT="__ROOT__";window.MRE_SEARCH="__SEARCHURL__";</script>
 </head>
 <body>
 <div class="app">
@@ -19,10 +19,10 @@
     <div class="sb-head">
       <a class="sb-brand" href="__ROOT__index.html">
         <span class="logo">M</span>
-        <span class="nm">Mobile-ReverseSkill<small>authorized mobile RE toolkit</small></span>
+        <span class="nm">Mobile-ReverseSkill<small>__BRANDSUB__</small></span>
       </a>
       <div class="sb-search">
-        <input id="q" type="text" placeholder="Search docs…" autocomplete="off" spellcheck="false">
+        <input id="q" type="text" placeholder="__SEARCHPH__" autocomplete="off" spellcheck="false">
         <kbd>/</kbd>
       </div>
       <div class="sb-results" id="results" hidden></div>
@@ -31,7 +31,7 @@
 __SIDEBAR__
     </nav>
     <div class="sb-foot">
-      <span>MIT · authorized use only</span>
+      <span>__FOOTER__</span>
       <button class="tog" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">◐</button>
     </div>
   </aside>
@@ -41,8 +41,9 @@ __SIDEBAR__
       <button class="burger" id="burger" aria-label="Menu">☰</button>
       <span class="crumb">__CRUMB__</span>
       <div class="sp">
+        __LANGSWITCH__
         <a href="https://github.com/alvinhayy/Mobile-ReverseSkill" target="_blank" rel="noopener">GitHub ↗</a>
-        <a href="__EDIT__" target="_blank" rel="noopener">Edit</a>
+        <a href="__EDIT__" target="_blank" rel="noopener">__EDITLABEL__</a>
       </div>
     </div>
     <div class="content">
