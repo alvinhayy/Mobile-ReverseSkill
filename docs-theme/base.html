@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>__TITLE__ · Mobile-ReverseSkill</title>
+<meta name="description" content="__DESC__">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="__ROOT__assets/style.css">
+<link rel="stylesheet" href="__ROOT__assets/code.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%233b5bdb'/><text x='16' y='23' font-family='monospace' font-size='20' font-weight='700' fill='white' text-anchor='middle'>M</text></svg>">
+<script>window.__ROOT__="__ROOT__";</script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="sb-head">
+      <a class="sb-brand" href="__ROOT__index.html">
+        <span class="logo">M</span>
+        <span class="nm">Mobile-ReverseSkill<small>authorized mobile RE toolkit</small></span>
+      </a>
+      <div class="sb-search">
+        <input id="q" type="text" placeholder="Search docs…" autocomplete="off" spellcheck="false">
+        <kbd>/</kbd>
+      </div>
+      <div class="sb-results" id="results" hidden></div>
+    </div>
+    <nav class="sb-nav">
+__SIDEBAR__
+    </nav>
+    <div class="sb-foot">
+      <span>MIT · authorized use only</span>
+      <button class="tog" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">◐</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+      <span class="crumb">__CRUMB__</span>
+      <div class="sp">
+        <a href="https://github.com/alvinhayy/Mobile-ReverseSkill" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="__EDIT__" target="_blank" rel="noopener">Edit</a>
+      </div>
+    </div>
+    <div class="content">
+      <article class="article md">
+__CONTENT__
+        <div class="pager">__PAGER__</div>
+      </article>
+      <aside class="toc">__TOC__</aside>
+    </div>
+  </div>
+</div>
+<script src="__ROOT__assets/app.js"></script>
+</body>
+</html>

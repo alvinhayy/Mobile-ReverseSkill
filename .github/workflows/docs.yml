@@ -5,7 +5,8 @@ on:
     branches: [main]
     paths:
       - docs/**
-      - mkdocs.yml
+      - docs-theme/**
+      - scripts/build-docs.py
       - requirements-docs.txt
       - .github/workflows/docs.yml
   workflow_dispatch:
@@ -30,7 +31,7 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-docs.txt
       - run: pip install -r requirements-docs.txt
-      - run: mkdocs build --verbose
+      - run: python scripts/build-docs.py --out site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

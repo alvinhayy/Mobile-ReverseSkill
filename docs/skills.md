@@ -9,38 +9,10 @@ Three composable, model-invoked skills live in
 skill when the task matches its description; each one orchestrates the repo's scripts, Frida
 helpers and reference docs.
 
-<div class="grid cards" markdown>
-
--   :material-magnify-scan:{ .lg .middle } &nbsp; **reverse-engineer**
-
-    ---
-
-    Static analysis of Android APKs, iOS IPAs and web bundles — extract endpoints, secrets,
-    permissions and code flow, separate real endpoints from planted honeypots, and report as
-    JSON + Markdown.
-
-    [:octicons-arrow-right-24: Source](https://github.com/alvinhayy/Mobile-ReverseSkill/tree/main/skills/reverse-engineer)
-
--   :material-target:{ .lg .middle } &nbsp; **mobile-vuln-hunt**
-
-    ---
-
-    Vulnerability-class detection over decompiled trees — ripgrep signatures (zero deps) +
-    optional semgrep taint rules, then triage (exported check, attacker-APK discipline) and
-    per-class dynamic PoCs.
-
-    [:octicons-arrow-right-24: Source](https://github.com/alvinhayy/Mobile-ReverseSkill/tree/main/skills/mobile-vuln-hunt)
-
--   :material-bee:{ .lg .middle } &nbsp; **afl-fuzzing**
-
-    ---
-
-    Greybox-fuzz Android native `.so` libraries **on-device** with AFL++ — cross-compile for
-    arm64, harness a JNI parser with a stub `JNIEnv`, detect bugs with ASan/`libdislocator`, and
-    validate the harness actually reaches the target.
-
-    [:octicons-arrow-right-24: Source](https://github.com/alvinhayy/Mobile-ReverseSkill/tree/main/skills/afl-fuzzing)
-
+<div class="cards">
+<a class="card" href="https://github.com/alvinhayy/Mobile-ReverseSkill/tree/main/skills/reverse-engineer"><div class="em">🧩</div><h4>reverse-engineer</h4><p>Static analysis of Android APKs, iOS IPAs and web bundles — extract endpoints, secrets, permissions and code flow, separate real endpoints from planted honeypots, report as JSON + Markdown.</p><div class="go">Source →</div></a>
+<a class="card" href="https://github.com/alvinhayy/Mobile-ReverseSkill/tree/main/skills/mobile-vuln-hunt"><div class="em">🎯</div><h4>mobile-vuln-hunt</h4><p>Vuln-class detection over decompiled trees — ripgrep signatures (zero deps) + optional semgrep taint rules, then triage (exported check, attacker-APK discipline) and per-class dynamic PoCs.</p><div class="go">Source →</div></a>
+<a class="card" href="https://github.com/alvinhayy/Mobile-ReverseSkill/tree/main/skills/afl-fuzzing"><div class="em">🐝</div><h4>afl-fuzzing</h4><p>Greybox-fuzz Android native .so libraries on-device with AFL++ — cross-compile for arm64, harness a JNI parser with a stub JNIEnv, detect bugs with ASan/libdislocator, validate harness reach.</p><div class="go">Source →</div></a>
 </div>
 
 ## How skills, commands and scripts fit together

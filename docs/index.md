@@ -1,7 +1,5 @@
 ---
-title: Introduction
-hide:
-  - navigation
+title: Home
 ---
 
 # Mobile-ReverseSkill
@@ -15,35 +13,12 @@ on-device AFL++, and slash commands that work straight after `git clone`.
     hits your **own or local backend**, never third-party production. Fuzzing runs offline against
     local libraries. Keep target identity, real domains and secrets out of **every** commit.
 
-<div class="grid cards" markdown>
+## What's inside
 
--   :material-magnify-scan:{ .lg .middle } &nbsp; **reverse-engineer**
-
-    ---
-
-    Static analysis of APK / IPA / web bundles — endpoints, secrets, permissions, code flow, and
-    separating real endpoints from planted honeypots.
-
-    [:octicons-arrow-right-24: `/re-static`](commands.md#static)
-
--   :material-target:{ .lg .middle } &nbsp; **mobile-vuln-hunt**
-
-    ---
-
-    Ripgrep signatures + optional semgrep taint over decompiled trees — 58 vuln classes with
-    root cause, signature, PoC and fix.
-
-    [:octicons-arrow-right-24: `/vuln-hunt`](commands.md#static)
-
--   :material-bee:{ .lg .middle } &nbsp; **afl-fuzzing**
-
-    ---
-
-    On-device AFL++ for Android native `.so` libraries — with a poison-pointer control that
-    **validates the harness actually reaches the target**.
-
-    [:octicons-arrow-right-24: `/fuzz-run`](commands.md#fuzzing)
-
+<div class="cards">
+<a class="card" href="commands.html#static"><div class="em">🧩</div><h4>reverse-engineer</h4><p>Static analysis of APK / IPA / web bundles — endpoints, secrets, permissions, code flow, and separating real endpoints from planted honeypots.</p><div class="go">/re-static →</div></a>
+<a class="card" href="commands.html#static"><div class="em">🎯</div><h4>mobile-vuln-hunt</h4><p>Ripgrep signatures + optional semgrep taint over decompiled trees — 58 vuln classes with root cause, signature, PoC and fix.</p><div class="go">/vuln-hunt →</div></a>
+<a class="card" href="commands.html#fuzzing"><div class="em">🐝</div><h4>afl-fuzzing</h4><p>On-device AFL++ for Android native .so libraries — with a poison-pointer control that validates the harness actually reaches the target.</p><div class="go">/fuzz-run →</div></a>
 </div>
 
 ## Quick start
@@ -83,15 +58,11 @@ Every engagement follows the same five-phase spine, mapped to the OWASP MASTG ch
 Skills, slash commands and the agent guide ship in each tool's **native format** — generated from
 the canonical sources and committed, so a plain clone works everywhere:
 
-:material-check: Claude Code &nbsp; · &nbsp; :material-check: opencode &nbsp; · &nbsp;
-:material-check: Codex &nbsp; · &nbsp; :material-check: Gemini CLI &nbsp; · &nbsp;
-:material-check: Cursor &nbsp; · &nbsp; :material-check: Copilot &nbsp; · &nbsp;
-:material-check: Windsurf &nbsp; · &nbsp; :material-check: Amp &nbsp; · &nbsp;
-:material-check: Crush &nbsp; · &nbsp; :material-check: ZCode
+✓ Claude Code &nbsp; · &nbsp; ✓ opencode &nbsp; · &nbsp; ✓ Codex &nbsp; · &nbsp;
+✓ Gemini CLI &nbsp; · &nbsp; ✓ Cursor &nbsp; · &nbsp; ✓ Copilot &nbsp; · &nbsp;
+✓ Windsurf &nbsp; · &nbsp; ✓ Amp &nbsp; · &nbsp; ✓ Crush &nbsp; · &nbsp; ✓ ZCode
 
----
-
-!!! info "Intercept backends — Burp **or** Gori"
+!!! info "Intercept backends — Burp or Gori"
     Two interchangeable HTTP(S)-intercept MCP backends are wired in `.mcp.json`:
     **Burp** (`mcp__burp__*`, proxy `:8080`) and **Gori** (`mcp__gori__*`, proxy `:8070`).
     Pick one per session — details in [Lab & MCP setup](MCP-SETUP.md).

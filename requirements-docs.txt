@@ -1,3 +1,4 @@
-# Docs site (MkDocs Material) — used by .github/workflows/docs.yml and local builds.
-mkdocs-material>=9.5
+# Docs site generator (scripts/build-docs.py) — used by CI and local builds.
+markdown>=3.5
 pymdown-extensions>=10.7
+pygments>=2.17
